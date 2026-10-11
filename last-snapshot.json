@@ -1,14 +1,14 @@
 {
-  "date": "2026-10-04",
+  "date": "2026-10-11",
   "prices": {
-    "etf_amundi_sp500_FR0011871128": { "price_eur": 60.26, "label": "Amundi PEA S&P 500 ETF" },
-    "etf_amundi_msci_world_LU1681043599": { "price_eur": 706.96, "label": "Amundi MSCI World ETF" },
-    "etf_amundi_stoxx_eu_seldiv_LU1812092168": { "price_eur": 24.165, "label": "Amundi Stoxx Europe Select Dividend" },
-    "danone_BN": { "price_eur": 59.12, "label": "Danone" },
-    "sanofi_SAN": { "price_eur": 70.81, "label": "Sanofi" },
-    "stellantis_STLAP": { "price_eur": 3.8825, "label": "Stellantis" },
-    "btc_eur": { "price_eur": 75500, "label": "Bitcoin" },
-    "eth_eur": { "price_eur": 2398, "label": "Ethereum" }
+    "etf_amundi_sp500_FR0011871128": { "price_eur": 61.22, "label": "Amundi PEA S&P 500 ETF" },
+    "etf_amundi_msci_world_LU1681043599": { "price_eur": 715.80, "label": "Amundi MSCI World ETF" },
+    "etf_amundi_stoxx_eu_seldiv_LU1812092168": { "price_eur": 24.015, "label": "Amundi Stoxx Europe Select Dividend" },
+    "danone_BN": { "price_eur": 58.70, "label": "Danone" },
+    "sanofi_SAN": { "price_eur": 71.52, "label": "Sanofi" },
+    "stellantis_STLAP": { "price_eur": 4.0045, "label": "Stellantis" },
+    "btc_eur": { "price_eur": 73900, "label": "Bitcoin" },
+    "eth_eur": { "price_eur": 2221, "label": "Ethereum" }
   },
   "eres": {
     "last_checked": "2026-07-28",
@@ -19,5 +19,5 @@
       "eres_sycomore_europe_QS0009133891_PEI": { "value_eur": 1152, "label": "ERES Sycomore Europe Eco. (PEI)" }
     }
   },
-  "note": "Relevé du 04.10.2026 : accès direct (WebFetch) aux sites financiers (Boursorama, CoinGecko, sicavonline, zonebourse, funds360.euronext) toujours bloqué par le proxy réseau de l'environnement — mêmes domaines qu'aux relevés précédents. Prix issus d'extraits de recherche web agrégés, recoupés entre plusieurs sources quand possible : ETF/actions via cotations Boursorama du 02.10.2026 17h35 (clôture, marchés fermés le week-end du 03-04.10) ; Stellantis confirmé par deux requêtes indépendantes à 3,8825 € (02.10, +0,94 % séance, précédent 3,8465 €) ; Sanofi 70,81 € (02.10 clôture, -3,13 %, après un rebond à 73,10 € le 01.10 porté par l'annonce d'extension du partenariat immuno-oncologie avec Regeneron) ; crypto en cotation continue, BTC/EUR et ETH/EUR établis par moyenne de plusieurs plateformes EUR directes (CoinGecko, Coinbase, CoinMarketCap, Kraken, BTCDirect, Paybis) le 04.10, fourchettes respectives ≈75 065-76 000 € et ≈2 381-2 420 €. Aucun seuil franchi cette semaine — mouvement le plus marqué : Stellantis -7,0 % vs 27.09 (seuil ±10 % non franchi), suivi de BTC +1,5 % et ETH +1,6 %. ERES : septième recherche consécutive tentée (69 jours écoulés depuis le 28.07, largement ≥28 jours) mais toujours aucune VL fiable et récente trouvée pour les 3 fonds — sources pertinentes (zonebourse, sicavonline, funds360.euronext, eres-group) inaccessibles en lecture directe (proxy réseau) ; pour ERES Sélection Monétaire P, le même extrait VL=1 050,18 € daté du 28.01.2026 déjà écarté la semaine dernière est ressorti à nouveau, toujours non confirmable par lecture directe et de toute façon trop ancien ; rien de neuf pour les deux autres fonds. Valeurs du 28.07 conservées, nouvelle tentative prévue au prochain relevé (11.10.2026). Fait notable identifié cette semaine : le rapport CPI US de septembre, initialement attendu le 14.10, a été repoussé au 24.10.2026 en raison du shutdown budgétaire fédéral (BLS en fonctionnement très réduit depuis le 01.10) — publication maintenue à cette date pour permettre le calcul de la revalorisation (COLA) de la Social Security."
+  "note": "Relevé du 11.10.2026 : accès direct (WebFetch) aux sites financiers (Boursorama, CoinGecko) toujours bloqué par le proxy réseau de l'environnement (re-vérifié ce relevé). Prix issus d'extraits de recherche web agrégés : ETF/actions via cotations Boursorama/Fortuneo du 09.10.2026 17h35 (clôture, marchés fermés le week-end du 10-11.10), cohérentes entre sources ; crypto en cotation continue, BTC/EUR et ETH/EUR du 09.10 établis à partir de CoinGecko/Coinbase/CoinMarketCap/Crypto.com, fourchettes respectives ≈73 688-74 179 € et ≈2 218-2 225 €. Aucun seuil franchi cette semaine — mouvement le plus marqué : ETH -7,4 % vs 04.10 (seuil ±15 % non franchi), suivi de Stellantis +3,1 %. ERES : huitième recherche consécutive tentée (75 jours écoulés depuis le 28.07, largement ≥28 jours) ; une VL par part plus récente a été trouvée pour ERES Sélection Monétaire P (1 060,74 €, datée du 10.09.2026, Zonebourse, cohérente avec une série proche sur plusieurs jours) mais cette VL par part ne permet pas de recalculer les valeurs de position affichées (17 936 € / 9 512 €) sans connaître le nombre de parts détenues à la date de référence du 28.07 ; pour ERES Sélection S&P 500 P et ERES Sycomore Europe Eco., les valeurs trouvées cette semaine sont incohérentes entre sources et/ou trop anciennes (mars 2026 ou antérieur) et ont été écartées. Valeurs de position du 28.07 conservées, nouvelle tentative prévue au prochain relevé (18.10.2026). Fait notable : le shutdown budgétaire fédéral américain reste en cours ; le rapport CPI US de septembre reste attendu le 24.10.2026 (report depuis le 14.10 initial), aucun élément contredisant cette situation trouvé cette semaine."
 }
