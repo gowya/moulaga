@@ -1,14 +1,14 @@
 {
-  "date": "2026-10-18",
+  "date": "2026-10-25",
   "prices": {
-    "etf_amundi_sp500_FR0011871128": { "price_eur": 60.35, "label": "Amundi PEA S&P 500 ETF" },
-    "etf_amundi_msci_world_LU1681043599": { "price_eur": 709.55, "label": "Amundi MSCI World ETF" },
-    "etf_amundi_stoxx_eu_seldiv_LU1812092168": { "price_eur": 24.78, "label": "Amundi Stoxx Europe Select Dividend" },
-    "danone_BN": { "price_eur": 61.56, "label": "Danone" },
-    "sanofi_SAN": { "price_eur": 71.94, "label": "Sanofi" },
-    "stellantis_STLAP": { "price_eur": 3.985, "label": "Stellantis" },
-    "btc_eur": { "price_eur": 73000, "label": "Bitcoin" },
-    "eth_eur": { "price_eur": 2150, "label": "Ethereum" }
+    "etf_amundi_sp500_FR0011871128": { "price_eur": 60.14, "label": "Amundi PEA S&P 500 ETF" },
+    "etf_amundi_msci_world_LU1681043599": { "price_eur": 706.01, "label": "Amundi MSCI World ETF" },
+    "etf_amundi_stoxx_eu_seldiv_LU1812092168": { "price_eur": 24.675, "label": "Amundi Stoxx Europe Select Dividend" },
+    "danone_BN": { "price_eur": 62.24, "label": "Danone" },
+    "sanofi_SAN": { "price_eur": 74.12, "label": "Sanofi" },
+    "stellantis_STLAP": { "price_eur": 3.55, "label": "Stellantis" },
+    "btc_eur": { "price_eur": 72500, "label": "Bitcoin" },
+    "eth_eur": { "price_eur": 2140, "label": "Ethereum" }
   },
   "eres": {
     "last_checked": "2026-07-28",
@@ -19,5 +19,5 @@
       "eres_sycomore_europe_QS0009133891_PEI": { "value_eur": 1152, "label": "ERES Sycomore Europe Eco. (PEI)" }
     }
   },
-  "note": "Relevé du 18.10.2026 : accès direct (WebFetch) aux sites financiers (Boursorama, CoinGecko, Fortuneo) toujours bloqué par le proxy réseau de l'environnement (erreurs DNS, re-vérifié ce relevé). Prix issus d'extraits de recherche web agrégés : ETF/actions via cotations Boursorama/Zonebourse du 16.10.2026 (clôture, marchés fermés le week-end du 17-18.10), cohérentes entre les deux sources à quelques centimes près ; crypto en cotation continue, BTC/EUR et ETH/EUR du 17-18.10 établis à partir de CoinGecko/CoinMarketCap/Kraken, fourchettes respectives ≈72 250-74 090 € et ≈2 107-2 222 €. Aucun seuil franchi cette semaine — mouvement le plus marqué : Danone +4,9 % vs 11.10 (seuil ±10 % non franchi), suivi de l'Amundi Stoxx Europe Select Dividend +3,2 % et d'Ethereum -3,2 %. ERES : neuvième recherche consécutive tentée (82 jours écoulés depuis le 28.07, largement ≥28 jours), toujours sans résultat exploitable — aucune VL datée de 2026 retrouvée pour les ISIN exacts du compartiment ERES (QS0009118421/QS0009118918/QS0009133891) ; les résultats renvoient vers d'autres fonds ERES (ISIN différents) ou vers le fonds sous-jacent Sycomore Europe Eco Solutions, non exploitables pour recalculer les valeurs de position. Valeurs de position du 28.07 conservées, nouvelle tentative prévue au prochain relevé (25.10.2026). Correction méthodologique importante : contrairement à ce qu'indiquait le relevé du 11.10.2026, il n'y a pas eu de shutdown budgétaire fédéral américain en cours en octobre 2026 pour l'exercice 2027 — le Congrès a adopté début septembre 2026 une mesure de financement provisoire (continuing resolution) assurant le financement fédéral jusqu'au 11.12.2026 ; la mention d'un shutdown 'en cours depuis le 01.10' et d'un CPI 'reporté au 24.10' semble avoir confondu la situation de 2026 avec le shutdown réel de l'automne 2025 (01.10-12.11.2025, concernant l'exercice 2026). Le CPI de septembre 2026 a en réalité été publié à la date prévue le 14.10.2026 (BLS, 8h30 ET) : inflation annuelle 3,7 % (vs 3,4 % en août), cœur 2,6 % sur un an — publication qui a coïncidé avec un recul des actifs risqués (actions, or, bitcoin) dans les minutes suivantes."
+  "note": "Relevé du 25.10.2026 : accès direct (WebFetch) aux sites financiers (Boursorama, Zonebourse, AbcBourse, Fortuneo, CoinGecko, Kraken) de nouveau entièrement bloqué par le proxy réseau de l'environnement (erreurs DNS 'ENOTFOUND', 9 tentatives distinctes re-vérifiées cette semaine). Prix issus d'extraits de recherche web agrégés, recoupés entre Boursorama/Fortuneo/Zonebourse pour les actions/ETF (clôture du 23.10.2026, marchés fermés le week-end 24-25.10) et entre CoinGecko/Coinbase/Kraken/Investing.com/BitcoinWisdom pour la crypto (24-25.10, paires EUR directes). SEUIL FRANCHI cette semaine : Stellantis (-10,9 % vs le relevé du 18.10, ≈3,55 € au 23.10 vs 3,985 € au 18.10) — cinquième séance consécutive en baisse constatée le 19.10 (-5,8 %, repli 2026 estimé à ≈-60 % selon une seule source ABC Bourse non recoupée), nouveau repli le 23.10 (séance ≈-6 %), HSBC a abaissé son objectif de cours de 4 € à 3,30 € (maintien 'réduire') ; résultats T3 2026 attendus le 28.10, pas encore publiés. Aucun autre seuil franchi : ETF -0,35 % à -0,52 %, Danone +1,10 %, Sanofi +3,03 %, BTC/EUR -1,8 % à +1,9 % selon plateforme (fourchette 71 700-74 400 €), ETH/EUR -3,3 % à +3,3 % selon plateforme (fourchette 2 080-2 220 €, valeur centrale ≈-0,5 %). ERES : dixième recherche consécutive tentée (89 jours écoulés depuis le 28.07, largement ≥28 jours), toujours sans résultat exploitable — aucune VL datée de 2026 retrouvée pour les ISIN exacts du compartiment ERES (QS0009118421/QS0009118918/QS0009133891) ; les résultats renvoient vers d'autres fonds ERES (ISIN différents) ou vers le fonds sous-jacent Sycomore Europe Eco Solutions, non exploitables pour recalculer les valeurs de position. Valeurs de position du 28.07 conservées, nouvelle tentative prévue au prochain relevé. Fed (FOMC) et BCE : réunions attendues respectivement le 27-28.10 (décision 28.10) et les 28-29.10 (décision 29.10), toutes deux non encore tenues à la date de ce relevé ; niveau de taux directeur actuel non réconcilié entre les sources consultées (accès direct à federalreserve.gov et ecb.europa.eu bloqué). Résultats T3 2026 Danone (28.10), Stellantis (28.10) et Sanofi (30.10) tous attendus mais pas encore publiés à la date de ce relevé."
 }
