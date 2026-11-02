@@ -31,6 +31,10 @@ Ne jamais calculer, suggérer ou recommander un prix d'ordre, une allocation, un
 13. Mettre à jour `last-snapshot.json` (prix relevés + `eres_last_checked`)
 14. Committer et pousser sur `main`, message `Veille hebdo YYYY-MM-DD`
 
+## Alertes de cours (indépendantes de la routine)
+
+`.github/workflows/alertes-cours.yml` lance `scripts/alertes_cours.py` toutes les 30 min en séance (GitHub Actions, sans Claude). Seuils dans `alertes.json`, notification sur le téléphone via ntfy (topic dans le secret GitHub `NTFY_TOPIC`, à ne jamais écrire dans le repo public). La routine hebdo ne doit pas modifier `alertes.json`, `scripts/` ni `.github/` ; le workflow y commite lui-même le champ `sous_le_seuil` quand un seuil est franchi.
+
 ## Historique / décisions
 
 - **06.10.2026** — Ajout d'une sous-section "Fondamentaux ETF" (étape 8bis) suite à une question de l'utilisatrice : les 3 ETF larges PEA n'avaient jusqu'ici que leur prix/seuil (section Seuils), aucune métrique propre type ETF (TER, P/E de l'indice sous-jacent, tracking difference) — absence volontaire au départ car le P/E/CA/marges/consensus analystes de l'étape 8 ne s'appliquent qu'à des actions individuelles, mais rien n'empêchait d'ajouter les métriques pertinentes pour un ETF. Section ajoutée dans `index.html` (sous Fondamentaux) et dans l'étape 11.

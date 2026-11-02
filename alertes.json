@@ -1,0 +1,22 @@
+{
+  "alertes": [
+    {
+      "id": "sp500-pea",
+      "label": "ETF S&P 500 PEA",
+      "isin": "FR0011871128",
+      "symbol": "PSP5.PA",
+      "nom_attendu": "PEA S&P 500",
+      "seuil_bas_eur": 58.0,
+      "sous_le_seuil": false
+    },
+    {
+      "id": "msci-world",
+      "label": "ETF MSCI World",
+      "isin": "LU1681043599",
+      "symbol": "CW8.PA",
+      "nom_attendu": "MSCI World",
+      "seuil_bas_eur": 699.0,
+      "sous_le_seuil": false
+    }
+  ]
+}

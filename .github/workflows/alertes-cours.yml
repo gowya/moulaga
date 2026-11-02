@@ -1,0 +1,41 @@
+name: Alertes de cours
+
+on:
+  schedule:
+    # Toutes les 30 min, lun-ven, 07:00-16:30 UTC (couvre la séance Euronext 9h-17h30 heure de Paris, été comme hiver)
+    - cron: "*/30 7-16 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      test_notif:
+        description: "Envoyer une notification de test"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: alertes-cours
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Vérifier les seuils
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TEST_NOTIF: ${{ inputs.test_notif }}
+        run: python scripts/alertes_cours.py
+      - name: Enregistrer l'état si un seuil a été franchi
+        run: |
+          if ! git diff --quiet alertes.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add alertes.json
+            git commit -m "Alertes de cours : mise à jour de l'état"
+            git pull --rebase -q && git push
+          fi
