@@ -2,8 +2,10 @@ name: Alertes de cours
 
 on:
   schedule:
-    # Toutes les 30 min, lun-ven, 07:00-16:30 UTC (couvre la séance Euronext 9h-17h30 heure de Paris, été comme hiver)
-    - cron: "*/30 7-16 * * 1-5"
+    # Toutes les heures, lun-ven, 07:05-16:05 UTC (séance Euronext 9h-17h30 heure de Paris, été comme hiver)
+    - cron: "5 7-16 * * 1-5"
+    # Cours de clôture (17h40 Paris en hiver, 18h40 en été)
+    - cron: "40 16 * * 1-5"
   workflow_dispatch:
     inputs:
       test_notif:

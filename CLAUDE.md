@@ -33,7 +33,7 @@ Ne jamais calculer, suggérer ou recommander un prix d'ordre, une allocation, un
 
 ## Alertes de cours (indépendantes de la routine)
 
-`.github/workflows/alertes-cours.yml` lance `scripts/alertes_cours.py` toutes les 30 min en séance (GitHub Actions, sans Claude). Seuils dans `alertes.json`, notification sur le téléphone via ntfy (topic dans le secret GitHub `NTFY_TOPIC`, à ne jamais écrire dans le repo public). La routine hebdo ne doit pas modifier `alertes.json`, `scripts/` ni `.github/` ; le workflow y commite lui-même le champ `sous_le_seuil` quand un seuil est franchi.
+`.github/workflows/alertes-cours.yml` lance `scripts/alertes_cours.py` toutes les heures en séance + après la clôture (GitHub Actions, sans Claude). Seuils dans `alertes.json`, notification sur le téléphone via ntfy (topic dans le secret GitHub `NTFY_TOPIC`, à ne jamais écrire dans le repo public). La routine hebdo ne doit pas modifier `alertes.json`, `scripts/` ni `.github/` ; le workflow y commite lui-même le champ `sous_le_seuil` quand un seuil est franchi.
 
 ## Historique / décisions
 
