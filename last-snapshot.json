@@ -1,45 +1,45 @@
 {
-  "date": "2026-11-01",
+  "date": "2026-11-08",
   "prices": {
     "etf_amundi_sp500_FR0011871128": {
       "price_eur": 60.14,
       "label": "Amundi PEA S&P 500 ETF",
-      "note": "valeur du 23.10 reconduite — aucune cotation datée de cette semaine retrouvée avec certitude"
+      "note": "valeur du 23.10 reconduite — toujours aucune cotation datée de cette semaine retrouvée avec certitude"
     },
     "etf_amundi_msci_world_LU1681043599": {
       "price_eur": 706.01,
       "label": "Amundi MSCI World ETF",
-      "note": "valeur du 23.10 reconduite — aucune cotation datée de cette semaine retrouvée avec certitude"
+      "note": "valeur du 23.10 reconduite — toujours aucune cotation datée de cette semaine retrouvée avec certitude"
     },
     "etf_amundi_stoxx_eu_seldiv_LU1812092168": {
       "price_eur": 24.675,
       "label": "Amundi Stoxx Europe Select Dividend",
-      "note": "valeur du 23.10 reconduite — aucune cotation datée de cette semaine retrouvée avec certitude"
+      "note": "valeur du 23.10 reconduite — toujours aucune cotation datée de cette semaine retrouvée avec certitude"
     },
     "danone_BN": {
-      "price_eur": 63.24,
+      "price_eur": 67.06,
       "label": "Danone",
-      "note": "28.10, lendemain CA T3 (ABC Bourse)"
+      "note": "06.11 13h05, cours intrajournalier (Idéal Investisseur) — pas une clôture officielle confirmée"
     },
     "sanofi_SAN": {
-      "price_eur": 74.12,
+      "price_eur": 82.03,
       "label": "Sanofi",
-      "note": "valeur du 23.10 reconduite — aucune cotation post-résultats (30.10) retrouvée cette semaine"
+      "note": "04.11, plus haut de séance (plus haut de 150 séances, Idéal Investisseur) — pas une clôture officielle confirmée ; le 02.11 le cours était ≈79,70 €"
     },
     "stellantis_STLAP": {
-      "price_eur": 4.24,
+      "price_eur": 4.16,
       "label": "Stellantis",
-      "note": "28.10 clôture, après résultats T3 (+13% sur la séance)"
+      "note": "03.11 début d'après-midi (CIC Market Solutions) — pas une clôture officielle confirmée"
     },
     "btc_eur": {
       "price_eur": 72500,
       "label": "Bitcoin",
-      "note": "valeur du 25.10 reconduite — aucune cotation EUR directe datée trouvée cette semaine (CoinGecko/Kraken inaccessibles) ; aucune conversion USD->EUR effectuée conformément à la règle de suivi"
+      "note": "valeur du 25.10 reconduite — toujours aucune cotation EUR directe datée trouvée cette semaine (CoinGecko/Kraken inaccessibles) ; aucune conversion USD->EUR effectuée conformément à la règle de suivi"
     },
     "eth_eur": {
       "price_eur": 2140,
       "label": "Ethereum",
-      "note": "valeur du 25.10 reconduite — aucune cotation EUR directe datée trouvée cette semaine ; aucune conversion USD->EUR effectuée conformément à la règle de suivi"
+      "note": "valeur du 25.10 reconduite — toujours aucune cotation EUR directe datée trouvée cette semaine ; aucune conversion USD->EUR effectuée conformément à la règle de suivi"
     }
   },
   "eres": {
@@ -92,5 +92,5 @@
       }
     }
   },
-  "note": "Relevé du 01.11.2026 : semaine marquée par trois publications trimestrielles (Danone 28.10, Stellantis 28.10, Sanofi 30.10) et deux réunions de banques centrales (Fed 28.10, BCE 29.10). SEUIL FRANCHI : Stellantis (+19,4% vs 25.10, ~3,55€ -> ~4,24€) après un plus bas historique de 3,50€ en séance le 23.10 puis un bond de +13% le 28.10 à l'annonce de résultats T3 meilleurs qu'attendu (perte nette -90% sur un an, CA +1% au-dessus du consensus, objectifs 2026 confirmés). Danone +1,6% (63,24€, CA T3 +4% comparable au-delà du consensus) — pas de seuil. Sanofi : résultats T3 solides (CA net 14 444 M€ +16,2% publié/+14,3% CER, BNPA activités 3,55€ +22,0% publié, Dupixent 5,7Md€ +34,8%) mais aucune cotation post-résultats retrouvée cette semaine malgré plusieurs tentatives — valeur du 23.10 (74,12€) reconduite, seuil non évaluable. Les 3 ETF larges PEA n'ont pas pu être recotés avec une source datée fiable cette semaine (sources trouvées non datées ou antérieures à août) — valeurs du 23.10 reconduites, seuils non évaluables plutôt que d'inventer un chiffre. Crypto : pas de cotation EUR directe datée trouvée (CoinGecko/Kraken toujours inaccessibles) ; conformément à la règle de suivi (jamais de conversion manuelle depuis l'USD pour BTC/ETH), aucune estimation par conversion USD->EUR n'a été retenue — valeurs du 25.10 (BTC 72500€, ETH 2140€) reconduites, seuil non évaluable pour ces deux lignes cette semaine. Fed (FOMC, 28.10) : taux maintenus à 3,75-4,00% (vote 10-2 rapporté par une seule source, Admiral Markets/Bitcoin Magazine). BCE (29.10) : résultat de la réunion non confirmé dans les sources consultées malgré plusieurs recherches ciblées, anticipation pré-réunion d'un statu quo au taux de dépôt de 2,50%. Inflation zone euro confirmée à 3,8% en septembre (Eurostat) ; flash d'octobre attendu le 04.11, pas encore publié. ERES : onzième recherche consécutive tentée (96 jours écoulés depuis le 28.07), toujours aucun résultat exploitable pour les ISIN exacts du compartiment (QS0009118421/QS0009118918/QS0009133891) ; valeurs du 28.07 conservées. Accès direct WebFetch à l'ensemble des sites financiers et institutionnels usuels (Boursorama, Zonebourse, AbcBourse, Fortuneo, CoinGecko, Kraken, sec.gov, api.coingecko.com, ecb.europa.eu) toujours bloqué par le proxy réseau de l'environnement ; toutes les données proviennent de recherche web agrégée, recoupée entre sources indépendantes quand c'était possible."
+  "note": "Relevé du 08.11.2026 : comparaison vs 01.11.2026. SEUIL POSSIBLEMENT FRANCHI (sous réserve) : Sanofi (+7,5% à +10,7% selon le point retenu, 79,70€ le 02.11 à 82,03€ le 04.11 plus haut de séance) — aucune clôture officielle confirmée cette semaine, le franchissement du seuil de +10% ne vaut que sur la base du point intrajournalier le plus haut. Danone +6,0% (≈67,06€, 06.11 intrajournalier) et Stellantis -1,9% (≈4,16€, 03.11) ne franchissent pas de seuil. Les 3 ETF larges PEA et BTC/ETH n'ont toujours pas pu être recotés avec une source datée fiable cette semaine — valeurs reconduites, seuils non évaluables. Nouveautés analystes : Jefferies relève son avis sur Danone le 29.10 (objectif maintenu à 60€, titre +2,59% à 64,88€) ; Barclays relève son objectif sur Sanofi de 83€ à 90€ le 01.11 ; Jefferies reste à l'achat sur Stellantis le 28.10, JPMorgan neutre (sans cibles chiffrées retrouvées). Inflation flash zone euro d'octobre publiée le 04.11 (Eurostat) : accélération à 4,0% (vs 3,8% en septembre), plus haut niveau depuis septembre 2023. BCE : pas de réunion en novembre, prochaine le 17.12 (projections macro, date tierce non confirmée officiellement). Fed : pas de réunion en novembre, prochaine les 8-9.12 (décision le 9, SEP/dot plot). Budget fédéral US : échéance inchangée au 11.12, une source évoque 9 projets de loi sur 12 non votés par une chambre. Danone publiera ses résultats annuels 2026 le 24.02.2027 (date officielle confirmée) ; dates équivalentes Sanofi/Stellantis non retrouvées. ERES : dernière vérification effective le 28.10.2026 (11 jours écoulés au 08.11, sous le seuil de 28 jours) — aucune nouvelle recherche requise, valeurs du 28.10 reconduites. Accès direct WebFetch à l'ensemble des sites financiers et institutionnels usuels (Boursorama, Zonebourse, AbcBourse, Fortuneo, CoinGecko, Kraken, sec.gov, api.coingecko.com, ecb.europa.eu) toujours bloqué par le proxy réseau de l'environnement ; toutes les données proviennent de recherche web agrégée."
 }
