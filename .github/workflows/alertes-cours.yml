@@ -2,10 +2,12 @@ name: Alertes de cours
 
 on:
   schedule:
-    # Toutes les heures, lun-ven, 07:05-16:05 UTC (séance Euronext 9h-17h30 heure de Paris, été comme hiver)
-    - cron: "5 7-16 * * 1-5"
-    # Cours de clôture (17h40 Paris en hiver, 18h40 en été)
-    - cron: "40 16 * * 1-5"
+    # Toutes les heures, lun-ven, 07:23-16:23 UTC (séance Euronext 9h-17h30 heure de Paris, été comme hiver).
+    # Minutes décalées : GitHub saute plus souvent les exécutions planifiées en début d'heure.
+    # Il en saute quand même beaucoup, d'où la comparaison au plus bas de séance dans le script.
+    - cron: "23 7-16 * * 1-5"
+    # Cours de clôture (17h47 Paris en hiver, 18h47 en été)
+    - cron: "47 16 * * 1-5"
   workflow_dispatch:
     inputs:
       test_notif:
