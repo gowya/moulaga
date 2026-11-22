@@ -1,45 +1,45 @@
 {
-  "date": "2026-11-15",
+  "date": "2026-11-22",
   "prices": {
     "etf_amundi_sp500_FR0011871128": {
-      "price_eur": 60.05,
+      "price_eur": 58.0,
       "label": "Amundi PEA S&P 500 ETF",
-      "note": "clôture 13.11.2026 (Boursorama, confirmé Google Finance)"
+      "note": "cours exact non retrouvé cette semaine (proxy réseau bloque l'accès direct) ; alertes.json (script horaire indépendant) confirme un franchissement du seuil absolu de 58,00 € lors de sa vérification du 20.11.2026 16h15 UTC, toujours actif — valeur retenue ici est le seuil lui-même (plancher), pas une cotation confirmée ; vs réf. 60,05 € du 13.11, variation plancher estimée -3,4 %"
     },
     "etf_amundi_msci_world_LU1681043599": {
-      "price_eur": 708.80,
+      "price_eur": 679.63,
       "label": "Amundi MSCI World ETF",
-      "note": "clôture 13.11.2026 (Boursorama historique)"
+      "note": "BourseDirect (page séance, non datée avec précision), fourchette 1 mois 666,60-689,17 € ; cohérent avec alertes.json qui signale un franchissement du seuil absolu de 699 € depuis le 17.11.2026 12h56 UTC, toujours actif ; vs réf. 708,80 € du 13.11, -4,1 %"
     },
     "etf_amundi_stoxx_eu_seldiv_LU1812092168": {
-      "price_eur": 25.55,
+      "price_eur": 24.675,
       "label": "Amundi Stoxx Europe Select Dividend",
-      "note": "clôture 13.11.2026 (Boursorama, Zonebourse 25,58 € cohérent)"
+      "note": "dispersion importante et non datée avec précision cette semaine : BourseDirect 24,675 € (-3,4 % vs réf. 25,55 € du 13.11) ; Fortuneo ≈25,05 € (-2,0 %) ; extraETF 23,52 € (-7,9 %, franchirait le seuil ±7 % si confirmé) — valeur retenue = BourseDirect, écart non réconcilié, statut du seuil incertain"
     },
     "danone_BN": {
-      "price_eur": 69.80,
+      "price_eur": 67.36,
       "label": "Danone",
-      "note": "clôture 13.11.2026 17h35 (Boursorama, confirmé Boursedirect/Zonebourse)"
+      "note": "intrajournalier 19.11.2026 (-2,6 % ce jour-là, Idéal Investisseur) ; vs réf. 69,80 € du 13.11, -3,5 % ; plus haut de 30 séances à 70,60 € le 16.11"
     },
     "sanofi_SAN": {
-      "price_eur": 87.60,
+      "price_eur": 87.16,
       "label": "Sanofi",
-      "note": "clôture 13.11.2026 (Zonebourse) ; 12.11 clôture 87,98 € (Zonebourse/Boursedirect/ABC Bourse concordants)"
+      "note": "intrajournalier 17.11.2026 (-1,31 % ce jour-là, Idéal Investisseur) ; vs réf. 87,60 € du 13.11, -0,5 % ; plus haut de 250 séances à 87,98 € vers le 16.11 ; Citi relève son objectif de cours à 93 € le 13.11"
     },
     "stellantis_STLAP": {
-      "price_eur": 3.5125,
+      "price_eur": 3.27,
       "label": "Stellantis",
-      "note": "clôture 13.11.2026 17h39 (Fortuneo) ; ABC Bourse 3,5245 € (11h35, intrajournalier ce même jour), écart mineur ; SEUIL ±10% FRANCHI (baisse) vs réf. 4,16 € du 03.11"
+      "note": "intrajournalier 19.11.2026 (-0,41 % ce jour-là, -12 % sur une semaine selon la source, Idéal Investisseur) ; vs réf. 3,5125 € du 13.11, -6,9 % ; nouveaux plus bas de 5 ans cette semaine (3,40 € le 16.11, 3,28-3,30 € le 17.11) ; trois dégradations d'analystes (Oddo BHF, LBBW, HSBC)"
     },
     "btc_eur": {
-      "price_eur": 62389,
+      "price_eur": 58552,
       "label": "Bitcoin",
-      "note": "13.11.2026, moyenne de 3 cotations EUR directes convergentes (Coinbase 62 655 €, Bybit 62 119 €, Cryptoticker 62 393 €) ; aucune conversion USD->EUR effectuée"
+      "note": "18.11.2026, CoinGecko via cryptoticker ; dispersion cette semaine 58 552-60 600 € selon la source/date (aucune cotation datée du 20-22.11 trouvée) ; vs réf. 62 389 € du 13.11, -2,9 % à -6,2 % ; aucune conversion USD->EUR effectuée"
     },
     "eth_eur": {
-      "price_eur": 1748.70,
+      "price_eur": 1659.35,
       "label": "Ethereum",
-      "note": "13.11.2026, CoinGecko (cotation EUR directe), confirmé CoinMarketCap (1 748,61 €) ; SEUIL ±15% FRANCHI (baisse) vs réf. 2 140 € du 25.10 ; aucune conversion USD->EUR effectuée"
+      "note": "16.11.2026, convertisseur EUR mid-market ; fourchette 1 639-1 660 € évoquée les 18-19.11 selon une autre source ; vs réf. 1 748,70 € du 13.11, -5,1 % à -6,3 % ; aucune conversion USD->EUR effectuée"
     }
   },
   "eres": {
@@ -92,5 +92,5 @@
       }
     }
   },
-  "note": "Relevé du 15.11.2026 : comparaison vs 08.11.2026, cours retenus à la clôture du 13.11.2026 (dernière séance avant le week-end, aucune donnée datée du 14-15.11 trouvée). DEUX SEUILS FRANCHIS (baisse) : Stellantis (-14,5% à -15,6% selon la source, 4,16€ le 03.11 à ≈3,51-3,52€ le 13.11) et Ethereum (-18,28%, 2 140€ le 25.10 reconduite à ≈1 748,70€ le 13.11, deux sources EUR directes concordantes). Bitcoin proche sans franchir (-13,95% à -14,32%, ≈62 390€, trois sources EUR directes convergentes). Sanofi proche sans franchir (+6,79% à +9,86% selon le point de référence retenu, 87,60€ le 13.11). Danone +4,09% (69,80€) et les 3 ETF larges PEA (S&P500 -0,15%, MSCI World +0,40%, Stoxx Europe Sel. Div. +3,55%) ne franchissent pas de seuil. Nouveautés analystes : le 09.11, UBS (78→88€, neutre), Baader Europe (104→109€, achat) et BNP Paribas Exane (79→102€, neutre→surperformance) relèvent leur objectif sur Sanofi après les résultats T3, titre alors +1,77% à 85,22€ ; pour mémoire, Oddo BHF avait abaissé son objectif Stellantis de 5,50€ à 4,50€ le 29.10 (retrouvé cette semaine, non rapporté précédemment). CPI US octobre publié le 10.11 (BLS) : +0,4% sur un mois (vs +0,3% attendu), sous-jacent +0,3% (vs +0,2%), chiffre annuel non confirmé. Inflation finale zone euro toujours attendue le 18.11 (pas encore publiée). BCE : pas de réunion en novembre, prochaine le 17.12 (non confirmée sur source officielle). Fed : prochaine réunion 8-9.12, décision le 9 à 14h00 ET. Budget fédéral US : échéance confirmée au 11.12.2026 23h59 ET. ETF spot Bitcoin US : sorties nettes ≈1,28 Md$ la semaine du 02-06.11 (plus forte décollecte hebdo depuis fin juin), repli généralisé du marché crypto en fin de semaine. Fondamentaux ETF : nouveau P/E S&P500 sous-jacent 17,7x au 09.11 (FactSet, plus bas niveau depuis le 01.11.2023) ; nouveau proxy P/E Stoxx Europe Sel Div ≈13,14-13,25x (iShares EXSH, 11-12.11) ; TER et tracking difference des 3 ETF inchangés, reconduits ; MSCI World toujours sans P/E indice daté de novembre. ERES : dernière vérification effective le 28.10.2026 (18 jours écoulés au 15.11, sous le seuil de 28 jours) — aucune nouvelle recherche requise, valeurs du 28.10 reconduites, prochaine vérification vers le 25.11.2026. Valeur tendance (FR0013412020) : toujours aucune donnée plus récente que fin juillet 2026 trouvée, aucun second instrument de diversification identifié cette semaine avec une donnée fiable et datée. Accès direct WebFetch à l'ensemble des sites financiers et institutionnels usuels (Boursorama, Zonebourse, AbcBourse, Fortuneo, CoinGecko, Kraken, sec.gov, api.coingecko.com, ecb.europa.eu) toujours bloqué par le proxy réseau de l'environnement ; toutes les données proviennent de recherche web agrégée."
+  "note": "Relevé du 22.11.2026 : comparaison vs relevé du 15.11.2026 (cours de référence au 13.11). Aucune clôture datée du 20-22.11 retrouvée pour aucun des 8 instruments ; cours retenus dans la fenêtre 16-19.11 selon l'instrument, les plus récents trouvés. AUCUN SEUIL HEBDOMADAIRE FRANCHI AVEC CERTITUDE cette semaine sur cette base : Danone -3,5% (67,36€), Sanofi -0,5% quasi stable (87,16€), Stellantis -6,9% (≈3,27€, mais nouveaux plus bas de 5 ans et trois dégradations d'analystes - Oddo BHF 4,50→3,00€ neutre→sous-performance 17.11, LBBW 6,40→3,50€ achat→conserver, HSBC →3,30€ allègement 13.11), Bitcoin -2,9% à -6,2% (58 552-60 600€ selon source/date), Ethereum -5,1% à -6,3% (1 639-1 660€). ETF larges PEA : cours exacts non confirmés avec précision cette semaine (accès direct Boursorama/ABC Bourse/Fortuneo/stockanalysis.com/Yahoo Finance bloqué par le proxy réseau) ; alertes.json (script horaire indépendant) confirme toutefois un franchissement des seuils absolus de 58€ (S&P500 PEA, depuis le 20.11 16h15 UTC) et 699€ (MSCI World, depuis le 17.11 12h56 UTC) ; Stoxx Europe Sel Div dispersé entre -2,0% et -7,9% selon la source (BourseDirect/Fortuneo/extraETF), sans date fiable pour trancher - ce dernier franchirait potentiellement le seuil ±7% mais non confirmé. Correction de rapprochement sur les Fondamentaux ETF : le proxy P/E Stoxx Europe Sel Div de 13,14-13,25x retenu la semaine dernière provenait probablement d'un autre fonds (iShares Euro Dividend, indice zone euro uniquement) ; proxy correct (iShares EXSH, même indice paneuropéen) = 12,18x au 16.11. P/E S&P500 sous-jacent mis à jour : 18,3x (FactSet, 13.11), vs 17,7x la semaine dernière. TER et tracking difference des 3 ETF inchangés, reconduits. Nouveautés analystes : Citi relève Sanofi à 93€ le 13.11 (neutre maintenu) ; trois dégradations Stellantis cette semaine (Oddo BHF, LBBW, HSBC). Résultats Sanofi T4/année 2026 désormais datés au 28.01.2027 (calendrier investisseurs officiel). Inflation finale zone euro octobre confirmée à 4,0% sur un an le 18.11.2026 (Eurostat, vs flash 4,0% déjà connu), sous-jacente 2,6%. BCE : nouvelle estimation tierce 16-17.12.2026 (non confirmée officiellement), décision/annonce le 17 à 14h15 Paris. Fed : confirmé 8-9.12.2026, décision le 9 à 14h00 ET. Budget fédéral US : échéance inchangée au 11.12.2026 23h59 ET. ETF spot Bitcoin US : deuxième semaine consécutive de sorties nettes >1Md$ (≈-1,07Md$ semaine du 09-13.11, après -1,28Md$ la semaine du 02-06.11) ; cumul -1,91Md$ depuis le 05.11 sur 7 jours consécutifs ; 2026 YTD désormais négatif à ≈-1,98Md$. Fonds ERES : dernière vérification effective le 28.10.2026 (25 jours écoulés au 22.11, sous le seuil de 28 jours) — aucune nouvelle recherche requise, valeurs du 28.10 reconduites, prochaine vérification vers le 25.11.2026. Valeur tendance (FR0013412020) : toujours aucune donnée plus récente que la fiche du 31.07.2026 trouvée, aucun second instrument de diversification identifié cette semaine avec une donnée fiable et datée. Accès direct WebFetch à l'ensemble des sites financiers et institutionnels usuels (Boursorama, Zonebourse, AbcBourse, Fortuneo, CoinGecko, Kraken, sec.gov, api.coingecko.com, ecb.europa.eu, stockanalysis.com, Yahoo Finance) toujours bloqué par le proxy réseau de cet environnement ; toutes les données proviennent de recherche web agrégée, jamais d'une conversion manuelle USD→EUR."
 }
