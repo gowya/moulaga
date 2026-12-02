@@ -16,7 +16,7 @@
       "symbol": "CW8.PA",
       "nom_attendu": "MSCI World",
       "seuil_bas_eur": 699.0,
-      "sous_le_seuil": true
+      "sous_le_seuil": false
     }
   ]
 }
