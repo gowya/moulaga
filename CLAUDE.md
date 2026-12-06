@@ -37,6 +37,8 @@ Ne jamais calculer, suggérer ou recommander un prix d'ordre, une allocation, un
 
 ## Historique / décisions
 
+- **06.12.2026** — Le repo était repassé en privé, ce qui a coupé GitHub Pages (404 sur gowya.github.io/moulaga, forfait gratuit : Pages refusé sur repo privé). Remis en public et Pages réactivé sur `main` à la racine. La routine cloud arrivait pourtant à committer en privé : la contrainte d'accès du 28.07 semble levée, seul Pages impose le public. Ne pas repasser en privé sans forfait GitHub payant ou autre hébergement.
+
 - **10.11.2026** — Alertes de cours : GitHub ne lançait que 2-3 vérifications par jour au lieu d'une par heure. Le S&P 500 PEA est passé sous 58 € en séance les 05 et 06/11 sans alerte (clôtures au-dessus), et l'alerte MSCI World n'est partie que le 05/11 au soir. Le script compare désormais le plus bas des deux dernières séances au seuil, et les crons ont été décalés hors du début d'heure.
 
 - **06.10.2026** — Ajout d'une sous-section "Fondamentaux ETF" (étape 8bis) suite à une question de l'utilisatrice : les 3 ETF larges PEA n'avaient jusqu'ici que leur prix/seuil (section Seuils), aucune métrique propre type ETF (TER, P/E de l'indice sous-jacent, tracking difference) — absence volontaire au départ car le P/E/CA/marges/consensus analystes de l'étape 8 ne s'appliquent qu'à des actions individuelles, mais rien n'empêchait d'ajouter les métriques pertinentes pour un ETF. Section ajoutée dans `index.html` (sous Fondamentaux) et dans l'étape 11.
